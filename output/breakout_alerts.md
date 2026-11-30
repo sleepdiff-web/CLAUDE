@@ -1,3 +1,3 @@
-# Breakout ingredients — 2026-11-23
+# Breakout ingredients — 2026-11-30
 
 _No breakouts this week._
