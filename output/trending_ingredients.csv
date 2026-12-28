@@ -1,61 +1,61 @@
 rank,ingredient,score,is_breakout,is_new,growth_pct,mean_recent,acceleration,sustained,source,discovered_context,kalodata_url,google_trends_url
-1,chocomaltine adaptogen,31.96,False,True,300.0,1.0,0.47,False,trends,chocomaltine adaptogen,https://www.kalodata.com/product?keyword=chocomaltine+adaptogen,https://trends.google.com/trends/explore?q=chocomaltine+adaptogen
-2,happy liver,29.86,False,True,37.42,28.0,1.65,True,trends,happy liver supplement,https://www.kalodata.com/product?keyword=happy+liver,https://trends.google.com/trends/explore?q=happy+liver
-3,meaning,29.74,False,False,-1.56,78.75,-0.98,True,trends,supplement meaning,https://www.kalodata.com/product?keyword=meaning,https://trends.google.com/trends/explore?q=meaning
-4,nootropic coffee,28.97,False,True,275.0,3.75,-0.53,False,trends,nootropic coffee,https://www.kalodata.com/product?keyword=nootropic+coffee,https://trends.google.com/trends/explore?q=nootropic+coffee
-5,herbal,26.55,False,False,2.89,44.5,0.98,True,trends,anxiety herbal supplement,https://www.kalodata.com/product?keyword=herbal,https://trends.google.com/trends/explore?q=herbal
-6,superfood aruba,25.79,False,False,35.54,20.5,0.9,True,trends,superfood aruba,https://www.kalodata.com/product?keyword=superfood+aruba,https://trends.google.com/trends/explore?q=superfood+aruba
-7,remedy,25.32,False,False,2.98,47.5,0.18,True,trends,anxiety natural remedy,https://www.kalodata.com/product?keyword=remedy,https://trends.google.com/trends/explore?q=remedy
-8,longevity,25.07,False,False,-30.04,19.5,3.08,True,trends,best longevity supplement,https://www.kalodata.com/product?keyword=longevity,https://trends.google.com/trends/explore?q=longevity
-9,world,23.2,False,False,0.0,44.75,-0.2,True,trends,supplement world,https://www.kalodata.com/product?keyword=world,https://trends.google.com/trends/explore?q=world
-10,vitamin k2,21.34,False,False,-7.74,35.75,-0.04,True,trends,vitamin k2,https://www.kalodata.com/product?keyword=vitamin+k2,https://trends.google.com/trends/explore?q=vitamin+k2
-11,elemis superfood,20.32,False,False,9.46,20.25,0.47,True,trends,elemis superfood,https://www.kalodata.com/product?keyword=elemis+superfood,https://trends.google.com/trends/explore?q=elemis+superfood
-12,magnesium,19.22,False,False,-7.8,32.5,-0.56,True,trends,magnesium supplement,https://www.kalodata.com/product?keyword=magnesium,https://trends.google.com/trends/explore?q=magnesium
-13,nattokinase,18.36,False,True,-3.14,27.0,-0.35,True,trends,nattokinase supplement,https://www.kalodata.com/product?keyword=nattokinase,https://trends.google.com/trends/explore?q=nattokinase
-14,vitamin d3,18.14,False,False,-5.88,20.0,0.26,True,trends,vitamin d3 k2,https://www.kalodata.com/product?keyword=vitamin+d3,https://trends.google.com/trends/explore?q=vitamin+d3
-15,store,17.77,False,False,8.41,29.0,-1.35,True,trends,supplement store,https://www.kalodata.com/product?keyword=store,https://trends.google.com/trends/explore?q=store
-16,anti inflammatory,17.56,False,False,-3.83,34.5,-1.43,True,trends,best natural anti inflammatory supplement,https://www.kalodata.com/product?keyword=anti+inflammatory,https://trends.google.com/trends/explore?q=anti+inflammatory
-17,superfood,17.11,False,False,-0.55,22.75,-0.43,True,trends,superfood powder,https://www.kalodata.com/product?keyword=superfood,https://trends.google.com/trends/explore?q=superfood
-18,fiber,17.03,False,False,-12.92,22.75,-0.46,True,trends,fiber supplement,https://www.kalodata.com/product?keyword=fiber,https://trends.google.com/trends/explore?q=fiber
-19,nootropic pouches,16.71,False,False,-10.84,27.75,-1.09,True,trends,nootropic pouches,https://www.kalodata.com/product?keyword=nootropic+pouches,https://trends.google.com/trends/explore?q=nootropic+pouches
-20,whey protein,16.67,False,False,-5.53,23.5,-0.68,True,trends,whey protein,https://www.kalodata.com/product?keyword=whey+protein,https://trends.google.com/trends/explore?q=whey+protein
-21,superfood cleanser,16.59,False,False,17.14,10.25,-0.53,True,trends,superfood cleanser,https://www.kalodata.com/product?keyword=superfood+cleanser,https://trends.google.com/trends/explore?q=superfood+cleanser
-22,collagen,15.54,False,False,-0.95,13.0,-0.08,True,trends,collagen supplement,https://www.kalodata.com/product?keyword=collagen,https://trends.google.com/trends/explore?q=collagen
-23,lactoferrin,15.46,False,True,0.0,15.25,-0.34,True,trends,lactoferrin supplement,https://www.kalodata.com/product?keyword=lactoferrin,https://trends.google.com/trends/explore?q=lactoferrin
-24,probiotics,14.96,False,False,-8.75,18.25,-0.84,True,trends,probiotics,https://www.kalodata.com/product?keyword=probiotics,https://trends.google.com/trends/explore?q=probiotics
-25,zinc,14.85,False,False,-5.26,11.25,-0.18,True,trends,zinc supplement,https://www.kalodata.com/product?keyword=zinc,https://trends.google.com/trends/explore?q=zinc
-26,adaptogen,14.4,False,False,-13.13,21.5,-1.39,True,trends,what is adaptogen,https://www.kalodata.com/product?keyword=adaptogen,https://trends.google.com/trends/explore?q=adaptogen
-27,raw superfood,14.2,False,False,4.62,8.5,-0.48,True,trends,raw superfood,https://www.kalodata.com/product?keyword=raw+superfood,https://trends.google.com/trends/explore?q=raw+superfood
-28,superfood salad,14.12,False,False,-10.26,8.75,-0.23,True,trends,superfood salad,https://www.kalodata.com/product?keyword=superfood+salad,https://trends.google.com/trends/explore?q=superfood+salad
-29,calcium,13.77,False,False,-12.0,11.0,-0.59,True,trends,calcium supplement,https://www.kalodata.com/product?keyword=calcium,https://trends.google.com/trends/explore?q=calcium
-30,popeyes,13.3,False,False,2.8,13.75,-1.24,True,trends,popeyes supplement,https://www.kalodata.com/product?keyword=popeyes,https://trends.google.com/trends/explore?q=popeyes
-31,superfood greens,13.27,False,False,3.12,8.25,-0.72,True,trends,superfood greens,https://www.kalodata.com/product?keyword=superfood+greens,https://trends.google.com/trends/explore?q=superfood+greens
-32,creatina,12.25,False,False,-20.0,45.0,-4.6,True,trends,creatina,https://www.kalodata.com/product?keyword=creatina,https://trends.google.com/trends/explore?q=creatina
-33,laird superfood,11.2,False,False,-14.61,9.5,-1.47,True,trends,laird superfood,https://www.kalodata.com/product?keyword=laird+superfood,https://trends.google.com/trends/explore?q=laird+superfood
-34,nootropic blend,9.01,False,True,44.44,3.25,-1.08,False,trends,nootropic blend,https://www.kalodata.com/product?keyword=nootropic+blend,https://trends.google.com/trends/explore?q=nootropic+blend
-35,flu remedy,8.87,False,True,33.33,0.5,-0.18,False,trends,natural flu remedy,https://www.kalodata.com/product?keyword=flu+remedy,https://trends.google.com/trends/explore?q=flu+remedy
-36,adaptogen drinks,8.61,False,True,25.0,1.25,0.1,False,trends,adaptogen drinks,https://www.kalodata.com/product?keyword=adaptogen+drinks,https://trends.google.com/trends/explore?q=adaptogen+drinks
-37,garnier superfood,8.37,False,False,-28.42,8.5,-2.5,True,trends,garnier superfood,https://www.kalodata.com/product?keyword=garnier+superfood,https://trends.google.com/trends/explore?q=garnier+superfood
-38,superfood complete,7.38,False,False,-11.11,7.0,0.21,False,trends,superfood complete,https://www.kalodata.com/product?keyword=superfood+complete,https://trends.google.com/trends/explore?q=superfood+complete
-39,cough remedy,7.16,False,False,5.88,2.25,0.11,False,trends,natural cough remedy,https://www.kalodata.com/product?keyword=cough+remedy,https://trends.google.com/trends/explore?q=cough+remedy
-40,superfood smoothie,7.02,False,False,0.0,7.75,-0.16,False,trends,superfood smoothie,https://www.kalodata.com/product?keyword=superfood+smoothie,https://trends.google.com/trends/explore?q=superfood+smoothie
-41,source,6.74,False,False,-27.27,2.0,0.19,False,trends,supplement source,https://www.kalodata.com/product?keyword=source,https://trends.google.com/trends/explore?q=source
-42,guaranteed income,6.65,False,True,-28.57,3.75,-0.05,False,trends,guaranteed income supplement,https://www.kalodata.com/product?keyword=guaranteed+income,https://trends.google.com/trends/explore?q=guaranteed+income
-43,vitamin e oil,6.5,False,True,0.0,2.0,0.0,False,trends,vitamin e oil,https://www.kalodata.com/product?keyword=vitamin+e+oil,https://trends.google.com/trends/explore?q=vitamin+e+oil
-44,fenugreek,6.47,False,False,-5.0,4.75,-0.3,False,trends,fenugreek herbal supplement,https://www.kalodata.com/product?keyword=fenugreek,https://trends.google.com/trends/explore?q=fenugreek
-45,l theanine,6.38,False,True,0.0,1.0,0.0,False,trends,l theanine supplement,https://www.kalodata.com/product?keyword=l+theanine,https://trends.google.com/trends/explore?q=l+theanine
-46,beet root,6.38,False,True,0.0,1.0,0.0,False,trends,beet root supplement,https://www.kalodata.com/product?keyword=beet+root,https://trends.google.com/trends/explore?q=beet+root
-47,creatine,6.38,False,False,0.0,1.0,0.0,False,trends,creatine supplement,https://www.kalodata.com/product?keyword=creatine,https://trends.google.com/trends/explore?q=creatine
-48,green superfood,6.38,False,True,0.0,1.0,0.0,False,trends,green superfood,https://www.kalodata.com/product?keyword=green+superfood,https://trends.google.com/trends/explore?q=green+superfood
-49,improve gut,6.38,False,False,0.0,1.0,0.0,False,trends,improve gut health,https://www.kalodata.com/product?keyword=improve+gut,https://trends.google.com/trends/explore?q=improve+gut
-50,dog gut,6.38,False,False,0.0,1.0,0.0,False,trends,dog gut health,https://www.kalodata.com/product?keyword=dog+gut,https://trends.google.com/trends/explore?q=dog+gut
-51,cold remedy,6.38,False,False,0.0,1.0,0.0,False,trends,natural cold remedy,https://www.kalodata.com/product?keyword=cold+remedy,https://trends.google.com/trends/explore?q=cold+remedy
-52,adaptogen isolado,6.38,False,True,0.0,1.0,0.0,False,trends,adaptogen isolado,https://www.kalodata.com/product?keyword=adaptogen+isolado,https://trends.google.com/trends/explore?q=adaptogen+isolado
-53,nootropic,6.38,False,False,0.0,1.0,0.0,False,trends,what is a nootropic,https://www.kalodata.com/product?keyword=nootropic,https://trends.google.com/trends/explore?q=nootropic
-54,dietary,6.33,False,False,-46.67,1.0,-0.04,False,trends,dietary supplement,https://www.kalodata.com/product?keyword=dietary,https://trends.google.com/trends/explore?q=dietary
-55,nac,6.32,False,False,6.9,7.75,-1.18,False,trends,nac supplement benefits,https://www.kalodata.com/product?keyword=nac,https://trends.google.com/trends/explore?q=nac
-56,adaptogen original,6.24,False,False,-17.65,1.75,-0.18,False,trends,adaptogen original,https://www.kalodata.com/product?keyword=adaptogen+original,https://trends.google.com/trends/explore?q=adaptogen+original
-57,rhodiola,6.03,False,False,-37.5,1.25,-0.3,False,trends,explain what rhodiola rosea is and its primary uses as an adaptogen,https://www.kalodata.com/product?keyword=rhodiola,https://trends.google.com/trends/explore?q=rhodiola
-58,aarp medicare,5.02,False,True,-38.46,4.0,-1.38,False,trends,aarp medicare supplement,https://www.kalodata.com/product?keyword=aarp+medicare,https://trends.google.com/trends/explore?q=aarp+medicare
-59,nicotine nootropic,3.64,False,False,-57.69,2.75,-2.14,False,trends,nicotine nootropic,https://www.kalodata.com/product?keyword=nicotine+nootropic,https://trends.google.com/trends/explore?q=nicotine+nootropic
-60,nmn,2.5,False,False,0.0,0.0,0.0,False,trends,nmn supplement,https://www.kalodata.com/product?keyword=nmn,https://trends.google.com/trends/explore?q=nmn
+1,vitamin d3,41.44,False,False,-3.49,65.75,7.84,True,trends,vitamin d3 k2,https://www.kalodata.com/product?keyword=vitamin+d3,https://trends.google.com/trends/explore?q=vitamin+d3
+2,meaning,40.5,False,False,-2.73,84.5,2.75,True,trends,supplement meaning,https://www.kalodata.com/product?keyword=meaning,https://trends.google.com/trends/explore?q=meaning
+3,magnesium,37.44,False,False,-1.0,49.75,5.8,True,trends,magnesium supplement,https://www.kalodata.com/product?keyword=magnesium,https://trends.google.com/trends/explore?q=magnesium
+4,cough remedy,37.1,False,False,12.4,85.0,0.51,True,trends,natural cough remedy,https://www.kalodata.com/product?keyword=cough+remedy,https://trends.google.com/trends/explore?q=cough+remedy
+5,remedy,36.26,False,False,7.97,81.25,0.85,True,trends,anxiety natural remedy,https://www.kalodata.com/product?keyword=remedy,https://trends.google.com/trends/explore?q=remedy
+6,anti inflammatory,36.04,False,False,25.0,27.5,5.33,True,trends,best anti inflammatory supplement,https://www.kalodata.com/product?keyword=anti+inflammatory,https://trends.google.com/trends/explore?q=anti+inflammatory
+7,probiotics,35.54,False,False,-1.12,44.25,4.79,True,trends,probiotics,https://www.kalodata.com/product?keyword=probiotics,https://trends.google.com/trends/explore?q=probiotics
+8,herbal,35.13,False,False,1.2,63.0,2.67,True,trends,anxiety herbal supplement,https://www.kalodata.com/product?keyword=herbal,https://trends.google.com/trends/explore?q=herbal
+9,acai,34.83,False,True,11.3,83.75,-0.2,True,trends,acai superfood,https://www.kalodata.com/product?keyword=acai,https://trends.google.com/trends/explore?q=acai
+10,whey protein,32.14,False,False,-1.24,39.75,3.88,True,trends,whey protein,https://www.kalodata.com/product?keyword=whey+protein,https://trends.google.com/trends/explore?q=whey+protein
+11,heartburn remedy,31.4,False,False,300.0,1.0,0.02,False,trends,natural heartburn remedy,https://www.kalodata.com/product?keyword=heartburn+remedy,https://trends.google.com/trends/explore?q=heartburn+remedy
+12,growth whey,30.98,False,False,-20.99,24.0,4.99,True,trends,growth whey,https://www.kalodata.com/product?keyword=growth+whey,https://trends.google.com/trends/explore?q=growth+whey
+13,nac,30.18,False,False,-11.11,33.0,3.77,True,trends,nac supplement benefits,https://www.kalodata.com/product?keyword=nac,https://trends.google.com/trends/explore?q=nac
+14,superfood,29.14,False,False,-1.97,43.5,2.31,True,trends,superfood powder,https://www.kalodata.com/product?keyword=superfood,https://trends.google.com/trends/explore?q=superfood
+15,cold remedy,29.05,False,False,0.53,47.0,1.89,True,trends,natural cold remedy,https://www.kalodata.com/product?keyword=cold+remedy,https://trends.google.com/trends/explore?q=cold+remedy
+16,nootropics,28.14,False,False,-1.84,40.0,2.26,True,trends,nootropics,https://www.kalodata.com/product?keyword=nootropics,https://trends.google.com/trends/explore?q=nootropics
+17,zinc,27.24,False,False,-2.88,29.5,2.95,True,trends,zinc supplement benefits,https://www.kalodata.com/product?keyword=zinc,https://trends.google.com/trends/explore?q=zinc
+18,whey dux,27.14,False,True,-25.13,18.25,4.03,True,trends,whey dux,https://www.kalodata.com/product?keyword=whey+dux,https://trends.google.com/trends/explore?q=whey+dux
+19,whey isolado,26.2,False,False,-25.47,19.75,3.5,True,trends,whey isolado,https://www.kalodata.com/product?keyword=whey+isolado,https://trends.google.com/trends/explore?q=whey+isolado
+20,vitamin k2,25.66,False,False,-0.55,22.75,2.99,True,trends,vitamin k2,https://www.kalodata.com/product?keyword=vitamin+k2,https://trends.google.com/trends/explore?q=vitamin+k2
+21,superfood smoothie,24.65,False,False,-3.23,15.0,3.36,True,trends,superfood smoothie,https://www.kalodata.com/product?keyword=superfood+smoothie,https://trends.google.com/trends/explore?q=superfood+smoothie
+22,pizza,23.85,False,False,0.0,75.75,-3.03,True,trends,best pizza near me,https://www.kalodata.com/product?keyword=pizza,https://trends.google.com/trends/explore?q=pizza
+23,adaptogen,23.15,False,False,-25.0,17.25,2.53,True,trends,what is adaptogen,https://www.kalodata.com/product?keyword=adaptogen,https://trends.google.com/trends/explore?q=adaptogen
+24,longevity,22.64,False,False,-4.99,40.5,0.01,True,trends,best longevity supplement,https://www.kalodata.com/product?keyword=longevity,https://trends.google.com/trends/explore?q=longevity
+25,store,22.06,False,False,0.0,88.25,-8.7,True,trends,supplement store,https://www.kalodata.com/product?keyword=store,https://trends.google.com/trends/explore?q=store
+26,greens superfood,21.15,False,False,-1.47,16.75,1.79,True,trends,greens superfood powder,https://www.kalodata.com/product?keyword=greens+superfood,https://trends.google.com/trends/explore?q=greens+superfood
+27,popeyes,20.03,False,False,2.45,78.5,-13.76,True,trends,popeyes supplement,https://www.kalodata.com/product?keyword=popeyes,https://trends.google.com/trends/explore?q=popeyes
+28,elemis superfood,19.42,False,False,10.45,60.75,-4.0,True,trends,elemis superfood,https://www.kalodata.com/product?keyword=elemis+superfood,https://trends.google.com/trends/explore?q=elemis+superfood
+29,nootropic,19.15,False,False,-3.39,14.25,1.23,True,trends,what is a nootropic,https://www.kalodata.com/product?keyword=nootropic,https://trends.google.com/trends/explore?q=nootropic
+30,remedy constipation,18.57,False,False,16.36,16.0,-0.26,True,trends,natural remedy constipation,https://www.kalodata.com/product?keyword=remedy+constipation,https://trends.google.com/trends/explore?q=remedy+constipation
+31,garnier superfood,17.45,False,False,4.23,9.25,0.77,True,trends,garnier superfood,https://www.kalodata.com/product?keyword=garnier+superfood,https://trends.google.com/trends/explore?q=garnier+superfood
+32,flu remedy,16.49,False,True,-6.8,12.0,0.4,True,trends,natural flu remedy,https://www.kalodata.com/product?keyword=flu+remedy,https://trends.google.com/trends/explore?q=flu+remedy
+33,remedy uti,16.27,False,False,12.94,12.0,-0.55,True,trends,natural remedy uti,https://www.kalodata.com/product?keyword=remedy+uti,https://trends.google.com/trends/explore?q=remedy+uti
+34,laird superfood,10.3,False,False,40.0,1.75,0.4,False,trends,laird superfood,https://www.kalodata.com/product?keyword=laird+superfood,https://trends.google.com/trends/explore?q=laird+superfood
+35,superfood complete,10.21,False,False,-14.29,5.25,2.64,False,trends,superfood complete,https://www.kalodata.com/product?keyword=superfood+complete,https://trends.google.com/trends/explore?q=superfood+complete
+36,superfood aruba,9.86,False,False,3.12,24.75,-3.74,True,trends,superfood aruba,https://www.kalodata.com/product?keyword=superfood+aruba,https://trends.google.com/trends/explore?q=superfood+aruba
+37,harringtons superfood,9.58,False,True,-41.46,3.0,3.26,False,trends,harringtons superfood,https://www.kalodata.com/product?keyword=harringtons+superfood,https://trends.google.com/trends/explore?q=harringtons+superfood
+38,collagen,9.18,False,False,25.0,3.75,0.3,False,trends,collagen supplement,https://www.kalodata.com/product?keyword=collagen,https://trends.google.com/trends/explore?q=collagen
+39,superfood cleanser,8.16,False,False,20.0,1.5,0.05,False,trends,superfood cleanser,https://www.kalodata.com/product?keyword=superfood+cleanser,https://trends.google.com/trends/explore?q=superfood+cleanser
+40,l theanine,7.97,False,True,6.12,6.5,0.32,False,trends,l theanine supplement,https://www.kalodata.com/product?keyword=l+theanine,https://trends.google.com/trends/explore?q=l+theanine
+41,vitamin e oil,7.91,False,True,-5.26,6.75,0.65,False,trends,vitamin e oil,https://www.kalodata.com/product?keyword=vitamin+e+oil,https://trends.google.com/trends/explore?q=vitamin+e+oil
+42,fiber,7.67,False,False,-11.11,5.0,0.64,False,trends,fiber supplement,https://www.kalodata.com/product?keyword=fiber,https://trends.google.com/trends/explore?q=fiber
+43,nootropic pouches,7.58,False,False,-4.76,5.0,0.57,False,trends,nootropic pouches,https://www.kalodata.com/product?keyword=nootropic+pouches,https://trends.google.com/trends/explore?q=nootropic+pouches
+44,beet root,7.25,False,True,0.0,4.0,0.4,False,trends,beet root supplement,https://www.kalodata.com/product?keyword=beet+root,https://trends.google.com/trends/explore?q=beet+root
+45,green superfood,7.21,False,True,9.09,1.5,0.01,False,trends,green superfood,https://www.kalodata.com/product?keyword=green+superfood,https://trends.google.com/trends/explore?q=green+superfood
+46,dietary,7.14,False,False,-16.13,3.25,0.38,False,trends,dietary supplement,https://www.kalodata.com/product?keyword=dietary,https://trends.google.com/trends/explore?q=dietary
+47,creatine,7.07,False,False,-4.35,2.75,0.38,False,trends,creatine,https://www.kalodata.com/product?keyword=creatine,https://trends.google.com/trends/explore?q=creatine
+48,calcium,7.0,False,False,-18.18,2.25,0.37,False,trends,calcium supplement,https://www.kalodata.com/product?keyword=calcium,https://trends.google.com/trends/explore?q=calcium
+49,adaptogen original,6.87,False,False,-28.57,1.25,0.37,False,trends,adaptogen original,https://www.kalodata.com/product?keyword=adaptogen+original,https://trends.google.com/trends/explore?q=adaptogen+original
+50,whey adaptogen,6.82,False,False,-14.29,0.75,0.38,False,trends,whey adaptogen,https://www.kalodata.com/product?keyword=whey+adaptogen,https://trends.google.com/trends/explore?q=whey+adaptogen
+51,adaptogen isolado,6.82,False,True,-14.29,0.75,0.38,False,trends,adaptogen isolado,https://www.kalodata.com/product?keyword=adaptogen+isolado,https://trends.google.com/trends/explore?q=adaptogen+isolado
+52,make sushi,6.75,False,True,0.0,0.5,0.35,False,trends,how to make sushi,https://www.kalodata.com/product?keyword=make+sushi,https://trends.google.com/trends/explore?q=make+sushi
+53,aarp medicare,6.72,False,True,-25.0,0.75,0.3,False,trends,aarp medicare supplement,https://www.kalodata.com/product?keyword=aarp+medicare,https://trends.google.com/trends/explore?q=aarp+medicare
+54,nicotine nootropic,6.59,False,False,0.0,0.75,0.2,False,trends,nicotine nootropic,https://www.kalodata.com/product?keyword=nicotine+nootropic,https://trends.google.com/trends/explore?q=nicotine+nootropic
+55,rhodiola,6.55,False,False,-4.0,3.0,-0.06,False,trends,explain what rhodiola rosea is and its primary uses as an adaptogen,https://www.kalodata.com/product?keyword=rhodiola,https://trends.google.com/trends/explore?q=rhodiola
+56,adaptogen drinks,6.43,False,True,-20.0,1.0,0.05,False,trends,adaptogen drinks,https://www.kalodata.com/product?keyword=adaptogen+drinks,https://trends.google.com/trends/explore?q=adaptogen+drinks
+57,superfood greens,6.38,False,False,0.0,1.0,0.0,False,trends,superfood greens,https://www.kalodata.com/product?keyword=superfood+greens,https://trends.google.com/trends/explore?q=superfood+greens
+58,improve gut,6.38,False,False,0.0,1.0,0.0,False,trends,improve gut health,https://www.kalodata.com/product?keyword=improve+gut,https://trends.google.com/trends/explore?q=improve+gut
+59,dog gut,6.38,False,False,0.0,1.0,0.0,False,trends,dog gut health,https://www.kalodata.com/product?keyword=dog+gut,https://trends.google.com/trends/explore?q=dog+gut
+60,headache remedy,6.38,False,False,0.0,1.0,0.0,False,trends,natural headache remedy,https://www.kalodata.com/product?keyword=headache+remedy,https://trends.google.com/trends/explore?q=headache+remedy
